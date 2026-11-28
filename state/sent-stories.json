@@ -1,166 +1,6 @@
 [
   {
     "Tokens": [
-      "russian",
-      "missiles",
-      "hit",
-      "poland",
-      "what",
-      "happened",
-      "could",
-      "nato",
-      "respond",
-      "pummel",
-      "ukraine",
-      "soil",
-      "projectiles",
-      "tensions",
-      "rise"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6478784+00:00"
-  },
-  {
-    "Tokens": [
-      "denmark",
-      "thwarted",
-      "russian",
-      "plot",
-      "kill",
-      "us",
-      "ukrainian",
-      "rapper",
-      "accuses",
-      "russia",
-      "plotting",
-      "assassinate",
-      "unacceptable",
-      "eu",
-      "chief",
-      "condemns",
-      "alleged",
-      "citizen"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6480217+00:00"
-  },
-  {
-    "Tokens": [
-      "french",
-      "police",
-      "officers",
-      "sentenced",
-      "beating",
-      "music",
-      "producer",
-      "michel",
-      "zecler",
-      "guilty",
-      "assault",
-      "what",
-      "happens",
-      "now",
-      "found",
-      "racist",
-      "black"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6480586+00:00"
-  },
-  {
-    "Tokens": [
-      "trump",
-      "touts",
-      "meeting",
-      "xi",
-      "putin",
-      "offers",
-      "little",
-      "results",
-      "flaunts",
-      "camaraderie",
-      "has",
-      "show",
-      "watch",
-      "live",
-      "holds",
-      "press",
-      "conference"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6480904+00:00"
-  },
-  {
-    "Tokens": [
-      "fight",
-      "fossil",
-      "fuels",
-      "leaves",
-      "cop31",
-      "climate",
-      "talks",
-      "deadlock",
-      "spill",
-      "overtime",
-      "nations",
-      "quarrel"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6481052+00:00"
-  },
-  {
-    "Tokens": [
-      "white",
-      "police",
-      "officers",
-      "convicted",
-      "beating",
-      "black",
-      "man",
-      "france",
-      "paris",
-      "sentenced",
-      "prison",
-      "2020"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6481203+00:00"
-  },
-  {
-    "Tokens": [
-      "what",
-      "uk",
-      "eu",
-      "deal",
-      "could",
-      "mean",
-      "future",
-      "post",
-      "brexit",
-      "relations",
-      "reach",
-      "reset"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6481345+00:00"
-  },
-  {
-    "Tokens": [
-      "indian",
-      "man",
-      "sentenced",
-      "19",
-      "plus",
-      "years",
-      "plot",
-      "assassinate",
-      "us",
-      "based",
-      "sikh",
-      "separatist",
-      "leader",
-      "prison",
-      "conspiring",
-      "kill",
-      "york"
-    ],
-    "SentAt": "2026-11-21T11:23:35.6481479+00:00"
-  },
-  {
-    "Tokens": [
       "south",
       "korea",
       "education",
@@ -990,5 +830,84 @@
       "died"
     ],
     "SentAt": "2026-11-27T12:44:32.3885509+00:00"
+  },
+  {
+    "Tokens": [
+      "doctors",
+      "without",
+      "borders",
+      "outraged",
+      "staff",
+      "killed",
+      "gaza",
+      "israeli",
+      "direct",
+      "hit",
+      "clinic",
+      "kills",
+      "strike",
+      "two"
+    ],
+    "SentAt": "2026-11-28T11:59:13.1928105+00:00"
+  },
+  {
+    "Tokens": [
+      "canada",
+      "top",
+      "court",
+      "largely",
+      "upholds",
+      "quebec",
+      "ban",
+      "religious",
+      "symbols",
+      "public",
+      "servants",
+      "law",
+      "barring",
+      "sector",
+      "workers",
+      "wearing",
+      "can",
+      "keep",
+      "rules"
+    ],
+    "SentAt": "2026-11-28T11:59:13.1929474+00:00"
+  },
+  {
+    "Tokens": [
+      "afghanistan",
+      "explosion",
+      "kills",
+      "10",
+      "students",
+      "injures",
+      "more",
+      "than",
+      "100",
+      "official",
+      "school",
+      "eastern",
+      "wounds",
+      "90"
+    ],
+    "SentAt": "2026-11-28T11:59:13.192978+00:00"
+  },
+  {
+    "Tokens": [
+      "kenyan",
+      "doomsday",
+      "cult",
+      "leader",
+      "convicted",
+      "further",
+      "123",
+      "deaths",
+      "starvation",
+      "found",
+      "guilty",
+      "followers"
+    ],
+    "SentAt": "2026-11-28T11:59:13.1929911+00:00"
   }
 ]
