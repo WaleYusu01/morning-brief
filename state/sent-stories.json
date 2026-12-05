@@ -1,218 +1,6 @@
 [
   {
     "Tokens": [
-      "two",
-      "italians",
-      "killed",
-      "strike",
-      "kuwait",
-      "iran",
-      "denies",
-      "responsibility",
-      "why",
-      "denying",
-      "iranian",
-      "drone",
-      "attack",
-      "officials",
-      "say"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3883829+00:00"
-  },
-  {
-    "Tokens": [
-      "g\u00E9rard",
-      "depardieu",
-      "stand",
-      "trial",
-      "alleged",
-      "rape",
-      "actress",
-      "2018",
-      "court",
-      "rules",
-      "french",
-      "actor",
-      "charge",
-      "cinema",
-      "star",
-      "ordered",
-      "sexual",
-      "assault",
-      "accusation"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3884516+00:00"
-  },
-  {
-    "Tokens": [
-      "forgotten",
-      "vigilantes",
-      "sad",
-      "tales",
-      "deceased",
-      "wounded",
-      "nigerian",
-      "volunteer",
-      "fighters",
-      "nigeria"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3884903+00:00"
-  },
-  {
-    "Tokens": [
-      "eu",
-      "leaders",
-      "fail",
-      "bridge",
-      "budget",
-      "splits",
-      "talks",
-      "stall",
-      "reach",
-      "agreement",
-      "next",
-      "tense",
-      "summit"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3885139+00:00"
-  },
-  {
-    "Tokens": [
-      "leaders",
-      "clash",
-      "final",
-      "spain",
-      "election",
-      "debate",
-      "housing",
-      "dominates",
-      "run",
-      "crisis",
-      "immigration",
-      "dominate",
-      "campaign"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3885267+00:00"
-  },
-  {
-    "Tokens": [
-      "mushroom",
-      "murderer",
-      "erin",
-      "patterson",
-      "launches",
-      "last",
-      "ditch",
-      "high",
-      "court",
-      "appeal",
-      "bid",
-      "murder",
-      "convictions"
-    ],
-    "SentAt": "2026-11-27T12:44:32.388538+00:00"
-  },
-  {
-    "Tokens": [
-      "strobe",
-      "talbott",
-      "time",
-      "magazine",
-      "reporter",
-      "deputy",
-      "us",
-      "secretary",
-      "state",
-      "dies",
-      "aged",
-      "80",
-      "former",
-      "has",
-      "died"
-    ],
-    "SentAt": "2026-11-27T12:44:32.3885509+00:00"
-  },
-  {
-    "Tokens": [
-      "doctors",
-      "without",
-      "borders",
-      "outraged",
-      "staff",
-      "killed",
-      "gaza",
-      "israeli",
-      "direct",
-      "hit",
-      "clinic",
-      "kills",
-      "strike",
-      "two"
-    ],
-    "SentAt": "2026-11-28T11:59:13.1928105+00:00"
-  },
-  {
-    "Tokens": [
-      "canada",
-      "top",
-      "court",
-      "largely",
-      "upholds",
-      "quebec",
-      "ban",
-      "religious",
-      "symbols",
-      "public",
-      "servants",
-      "law",
-      "barring",
-      "sector",
-      "workers",
-      "wearing",
-      "can",
-      "keep",
-      "rules"
-    ],
-    "SentAt": "2026-11-28T11:59:13.1929474+00:00"
-  },
-  {
-    "Tokens": [
-      "afghanistan",
-      "explosion",
-      "kills",
-      "10",
-      "students",
-      "injures",
-      "more",
-      "than",
-      "100",
-      "official",
-      "school",
-      "eastern",
-      "wounds",
-      "90"
-    ],
-    "SentAt": "2026-11-28T11:59:13.192978+00:00"
-  },
-  {
-    "Tokens": [
-      "kenyan",
-      "doomsday",
-      "cult",
-      "leader",
-      "convicted",
-      "further",
-      "123",
-      "deaths",
-      "starvation",
-      "found",
-      "guilty",
-      "followers"
-    ],
-    "SentAt": "2026-11-28T11:59:13.1929911+00:00"
-  },
-  {
-    "Tokens": [
       "pakistan",
       "sends",
       "troops",
@@ -951,5 +739,172 @@
       "ukraine"
     ],
     "SentAt": "2026-12-04T04:32:56.2031893+00:00"
+  },
+  {
+    "Tokens": [
+      "pilot",
+      "rescued",
+      "us",
+      "fighter",
+      "jet",
+      "downed",
+      "strait",
+      "hormuz",
+      "16",
+      "near",
+      "crashing",
+      "uncertainty",
+      "around",
+      "cause",
+      "live"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1294933+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "names",
+      "mike",
+      "waltz",
+      "white",
+      "house",
+      "press",
+      "secretary",
+      "signalgate",
+      "who",
+      "spokesman",
+      "un",
+      "envoy",
+      "picks",
+      "next",
+      "appoints",
+      "ambassador"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1296198+00:00"
+  },
+  {
+    "Tokens": [
+      "highway",
+      "tunnel",
+      "fire",
+      "china",
+      "kills",
+      "26",
+      "state",
+      "media",
+      "reports",
+      "truck",
+      "driver",
+      "arrested",
+      "traffic",
+      "people",
+      "killed",
+      "road"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1296466+00:00"
+  },
+  {
+    "Tokens": [
+      "five",
+      "killed",
+      "foreign",
+      "nationals",
+      "held",
+      "hostage",
+      "pakistan",
+      "mine",
+      "attack",
+      "hostages",
+      "seized",
+      "militant",
+      "pakistani",
+      "official",
+      "balochistan",
+      "camp",
+      "many"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1296659+00:00"
+  },
+  {
+    "Tokens": [
+      "trump",
+      "claims",
+      "cuba",
+      "will",
+      "soon",
+      "free",
+      "plane",
+      "drops",
+      "leaflets",
+      "havana",
+      "small",
+      "calling",
+      "overthrow",
+      "government",
+      "mashed",
+      "potatoes",
+      "independence"
+    ],
+    "SentAt": "2026-12-05T12:14:46.129736+00:00"
+  },
+  {
+    "Tokens": [
+      "five",
+      "killed",
+      "explosion",
+      "russian",
+      "nuclear",
+      "centre",
+      "officials",
+      "say",
+      "fire",
+      "research",
+      "facility",
+      "kills",
+      "blast",
+      "top",
+      "weapons",
+      "center"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1297603+00:00"
+  },
+  {
+    "Tokens": [
+      "gambia",
+      "conducts",
+      "presidential",
+      "election",
+      "adama",
+      "barrow",
+      "seeks",
+      "third",
+      "term",
+      "voters",
+      "weigh",
+      "blackouts",
+      "high",
+      "prices"
+    ],
+    "SentAt": "2026-12-05T12:14:46.1297701+00:00"
+  },
+  {
+    "Tokens": [
+      "ethiopia",
+      "pm",
+      "abiy",
+      "ahmed",
+      "set",
+      "become",
+      "president",
+      "major",
+      "constitutional",
+      "change",
+      "lawmakers",
+      "back",
+      "east",
+      "africa",
+      "changes"
+    ],
+    "SentAt": "2026-12-05T12:14:46.129788+00:00"
   }
 ]
